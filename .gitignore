@@ -1,0 +1,6 @@
+# El cache del oraculo NO va al repositorio: se guarda en Drive.
+cache_oraculo.json
+oraculo_cache.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
